@@ -130,6 +130,7 @@ a { color: var(--pine); text-underline-offset: 3px; }
 
 /* ---------- 섹션 ---------- */
 main { display: block; }
+section[id] { scroll-margin-top: 84px; }
 .section { padding: 44px 0; }
 .section + .section { border-top: 1px solid var(--line); }
 .section h2 {
