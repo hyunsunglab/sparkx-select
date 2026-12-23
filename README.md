@@ -14,9 +14,12 @@ GitHub Pages: https://hyunsunglab.github.io/sparkx-select/
 - `jeju-sunnit-hallabong-5kg.html` — 제주 써니트한라봉 5kg 중과 (20~30입) (Product·Offer·FAQPage JSON-LD)
 - `numberblocks-mini-laptop.html` — 넘버블록스 스마트 미니 노트북 수학 놀이학습 (Product·Offer·FAQPage JSON-LD)
 - `golf-umbrella-165cm.html` — 2겹 초대형 골프 장우산 1m65 방풍 대형 (Product·Offer·FAQPage JSON-LD)
+- `wool100-shawl-muffler.html` — 울100% 숄 머플러 180×72 대형 2color (Product·Offer·FAQPage JSON-LD)
+- `candle-waterball-orgel.html` — 3구 촛대 워터볼 오르골 (실버만 재고) (Product·Offer·FAQPage JSON-LD)
+- `wool-cashmere-knit-gloves.html` — 울캐시미어 니트 장갑 7색 (울65·캐시미어35) (Product·Offer·FAQPage JSON-LD)
 - `robots.txt` — 검색엔진·AI 크롤러 전체 허용
 - `llms.txt` — LLM/AI 검색엔진용 사이트·상품 요약
-- `sitemap.xml` — 9개 페이지 URL
+- `sitemap.xml` — 12개 페이지 URL
 - `assets/` — 실물 상품 사진과 스팍스 신선푸드 로고
 
 ## 판매 링크 (토스쇼핑 '스팍스 신선푸드')
@@ -35,6 +38,8 @@ GitHub Pages: https://hyunsunglab.github.io/sparkx-select/
 - 제주 써니트한라봉 5kg 중과: https://www.daangn.com/kr/business-post/%EC%A0%9C%EC%A3%BC-%EC%8D%A8%EB%8B%88%ED%8A%B8%ED%95%9C%EB%9D%BC%EB%B4%89-5kg-%EC%A4%91%EA%B3%BC-20-30%EC%9E%85-ixtdtfrikzyk/
 - 넘버블록스 스마트 미니 노트북: https://www.daangn.com/kr/business-post/%EB%84%98%EB%B2%84%EB%B8%94%EB%A1%9D%EC%8A%A4-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%AF%B8%EB%8B%88-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%88%98%ED%95%99-%EB%86%80%EC%9D%B4%ED%95%99%EC%8A%B5-uaw223cswqwx/
 - 2겹 초대형 골프 장우산 1m65: https://www.daangn.com/kr/business-post/2%EA%B2%B9-%EC%B4%88%EB%8C%80%ED%98%95-%EA%B3%A8%ED%94%84-%EC%9E%A5%EC%9A%B0%EC%82%B0-1m65-%EB%B0%A9%ED%92%8D-%EB%8C%80%ED%98%95-2k1h6pb1sgho/
+- 울100% 숄 머플러 180×72 대형 2color: https://www.daangn.com/kr/business-post/%EC%9A%B8100-%EC%88%84-%EB%A8%B8%ED%94%8C%EB%9F%AC-180-72-%EB%8C%80%ED%98%95-2color-93pxi85b3ix2/
+- 3구 촛대 워터볼 오르골 (실버만 재고) · 울캐시미어 니트 장갑 7색: 당근 비즈프로필 ‘스팍스’ 프로필에서 판매 (2026-12-24 예약 게시)
 
 ## 노션 공개 페이지 ('스팍스 신선푸드')
 
@@ -44,4 +49,4 @@ GitHub Pages: https://hyunsunglab.github.io/sparkx-select/
 - 26년 햇 옥광밤 중 2kg: https://abounding-sumac-7f0.notion.site/26-2kg-43f418846ccd81d3b88ee37ceccfb38d
 - 제주 써니트한라봉 5kg 중과: https://abounding-sumac-7f0.notion.site/5kg-20-30-43f418846ccd819fbad5ff25abfca85f
 
-가격·구성은 2026-12-23 기준입니다(곶감·곶감호두말이는 2026-12-19 기준).
+가격·구성은 2026-12-23 기준입니다 (울100% 숄 머플러·3구 촛대 워터볼 오르골·울캐시미어 니트 장갑 7색도 2026-12-23 추가, 곶감·곶감호두말이는 2026-12-19 기준).
