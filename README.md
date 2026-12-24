@@ -5,7 +5,7 @@ GitHub Pages: https://hyunsunglab.github.io/sparkx-select/
 
 ## 구성
 
-- `index.html` — 전체 상품 소개·판매 채널·비교 홈
+- `index.html` — 허브(상품 카드 14종, 카드마다 직통 구매 버튼)·판매 채널·비교 홈
 - `yeongdong-bangeonsi-gotgam.html` — 충북 영동 반건시 햇곶감 보자기 선물세트 (Product·Offer·FAQPage JSON-LD)
 - `gotgam-hodumali.html` — 곶감호두말이 보자기 선물세트 (Product·Offer·FAQPage JSON-LD)
 - `cheongsong-apple-5.html` — 청송사과 선물세트 5호 4kg (15~17과) 팬캡포장 (Product·Offer·FAQPage JSON-LD)
@@ -30,6 +30,11 @@ GitHub Pages: https://hyunsunglab.github.io/sparkx-select/
 - 청송사과 선물세트 5호 4kg: https://toss.shopping/i/2841931609
 - 제주 홍매향 5kg 중과: https://toss.shopping/i/2841951173
 - 26년 햇 옥광밤 중 2kg: https://toss.shopping/i/2841974829
+- 제주 윈터프린스 5kg 중대과: https://toss.shopping/i/2843574601
+- 제주 써니트한라봉 3kg 중과: https://toss.shopping/i/2844675153
+- 제주 써니트한라봉 3kg 대과: https://toss.shopping/i/2844706617
+- 제주 하우스천혜향 3kg 중과: https://toss.shopping/i/2845762407
+- 제주 하우스천혜향 3kg 대과: https://toss.shopping/i/2845796407
 
 ## 판매 링크 (당근 비즈프로필 '스팍스')
 
@@ -39,7 +44,9 @@ GitHub Pages: https://hyunsunglab.github.io/sparkx-select/
 - 넘버블록스 스마트 미니 노트북: https://www.daangn.com/kr/business-post/%EB%84%98%EB%B2%84%EB%B8%94%EB%A1%9D%EC%8A%A4-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%AF%B8%EB%8B%88-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%88%98%ED%95%99-%EB%86%80%EC%9D%B4%ED%95%99%EC%8A%B5-uaw223cswqwx/
 - 2겹 초대형 골프 장우산 1m65: https://www.daangn.com/kr/business-post/2%EA%B2%B9-%EC%B4%88%EB%8C%80%ED%98%95-%EA%B3%A8%ED%94%84-%EC%9E%A5%EC%9A%B0%EC%82%B0-1m65-%EB%B0%A9%ED%92%8D-%EB%8C%80%ED%98%95-2k1h6pb1sgho/
 - 울100% 숄 머플러 180×72 대형 2color: https://www.daangn.com/kr/business-post/%EC%9A%B8100-%EC%88%84-%EB%A8%B8%ED%94%8C%EB%9F%AC-180-72-%EB%8C%80%ED%98%95-2color-93pxi85b3ix2/
-- 3구 촛대 워터볼 오르골 (실버만 재고) · 울캐시미어 니트 장갑 7색: 당근 비즈프로필 ‘스팍스’ 프로필에서 판매 (2026-12-24 예약 게시)
+- 제주 윈터프린스 5kg 중대과: https://www.daangn.com/kr/business-post/%EC%A0%9C%EC%A3%BC-%EC%9C%88%ED%84%B0%ED%94%84%EB%A6%B0%EC%8A%A4-5kg-%EC%A4%91%EB%8C%80%EA%B3%BC-%EA%B2%A8%EC%9A%B8-%EB%A7%8C%EA%B0%90%EB%A5%98-zngmzb7i2u3k/
+- 3구 촛대 워터볼 오르골 (실버만 재고): https://www.daangn.com/kr/business-post/3%EA%B5%AC-%EC%B4%9B%EB%8C%80-%EC%9B%8C%ED%84%B0%EB%B3%BC-%EC%98%A4%EB%A5%B4%EA%B3%A8-66-900%EC%9B%90-xqbjf6uynbon/
+- 울캐시미어 니트 장갑 7색: https://www.daangn.com/kr/business-post/%EC%9A%B8%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4-%EB%8B%88%ED%8A%B8-%EC%9E%A5%EA%B0%91-7%EC%83%89-26-900%EC%9B%90-g27tixqy537c/
 
 ## 노션 공개 페이지 ('스팍스 신선푸드')
 
@@ -49,4 +56,4 @@ GitHub Pages: https://hyunsunglab.github.io/sparkx-select/
 - 26년 햇 옥광밤 중 2kg: https://abounding-sumac-7f0.notion.site/26-2kg-43f418846ccd81d3b88ee37ceccfb38d
 - 제주 써니트한라봉 5kg 중과: https://abounding-sumac-7f0.notion.site/5kg-20-30-43f418846ccd819fbad5ff25abfca85f
 
-가격·구성은 2026-12-23 기준입니다 (울100% 숄 머플러·3구 촛대 워터볼 오르골·울캐시미어 니트 장갑 7색도 2026-12-23 추가, 곶감·곶감호두말이는 2026-12-19 기준).
+가격·구성은 2026-12-24 기준입니다 (제주 윈터프린스 5kg·써니트한라봉 3kg·하우스천혜향 3kg은 2026-12-24 추가, 울100% 숄 머플러·3구 촛대 워터볼 오르골·울캐시미어 니트 장갑 7색은 2026-12-23 추가, 곶감·곶감호두말이는 2026-12-19 기준).

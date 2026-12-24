@@ -1,6 +1,6 @@
 # 스팍스 셀렉트 (Sparkx Select)
 
-> 산지직송 신선식품과 리빙·완구를 소개하는 스팍스의 상품 큐레이션 페이지입니다. 판매는 토스쇼핑 '스팍스 신선푸드'와 당근 비즈프로필 '스팍스'에서 진행합니다. 아래 가격·구성은 2026-12-23 기준이며, 최종 가격과 옵션은 각 판매 페이지에서 확인해야 합니다.
+> 산지직송 신선식품과 리빙·완구를 소개하는 스팍스의 상품 큐레이션 페이지입니다. 판매는 토스쇼핑 '스팍스 신선푸드'와 당근 비즈프로필 '스팍스'에서 진행합니다. 아래 가격·구성은 2026-12-24 기준이며, 최종 가격과 옵션은 각 판매 페이지에서 확인해야 합니다.
 
 - 사이트: https://hyunsunglab.github.io/sparkx-select/
 - 상세 소개 글(티스토리): https://sparkx-select.tistory.com
@@ -14,6 +14,9 @@
 
 - [충북 영동 반건시 햇곶감 보자기 선물세트](https://hyunsunglab.github.io/sparkx-select/yeongdong-bangeonsi-gotgam.html): 충북 영동(국산) 반건시 햇곶감 선물세트. 20개입(650g 내외) 20,900원 / 30개입(1kg 내외) 29,900원. 전국 무료배송(제주 4,000원·도서산간 5,000원 추가). 종이박스+수축필름+보자기. 수령 즉시 냉동 보관. 구매: https://toss.shopping/i/2827080185
 - [곶감호두말이 보자기 선물세트](https://hyunsunglab.github.io/sparkx-select/gotgam-hodumali.html): 충북 영동 곶감(국산) 속에 호두(미국산)를 말아 넣은 곶감호두말이 선물세트. 20구(330g 내외) 25,900원 / 30구(450g 내외) 33,900원. 전국 무료배송(제주 4,000원·도서산간 5,000원 추가). 종이박스+개별 포장+보자기. -18℃ 이하 냉동 보관. 호두(견과류) 알레르기 유발물질 함유. 구매: https://toss.shopping/i/2827500855 (20구), https://toss.shopping/i/2827500857 (30구)
+- [제주 윈터프린스 5kg 중대과](https://hyunsunglab.github.io/sparkx-select/#card-winterprince): 국내산(제주) 제주 윈터프린스 5kg 중대과 일반포장. 33,900원(배송비 포함). 무료배송(제주·도서산간 각 3,000원 추가), CJ대한통운. 농촌진흥청 감귤연구소가 육성한 국산 만감류, 12월~1월 제철, 껍질이 잘 벗겨지고 과즙이 풍부. 구매: https://toss.shopping/i/2843574601 (토스쇼핑), https://www.daangn.com/kr/business-post/%EC%A0%9C%EC%A3%BC-%EC%9C%88%ED%84%B0%ED%94%84%EB%A6%B0%EC%8A%A4-5kg-%EC%A4%91%EB%8C%80%EA%B3%BC-%EA%B2%A8%EC%9A%B8-%EB%A7%8C%EA%B0%90%EB%A5%98-zngmzb7i2u3k/ (당근 소식)
+- [제주 써니트한라봉 3kg 중과·대과](https://hyunsunglab.github.io/sparkx-select/#card-hallabong3): 국내산(제주) 써니트한라봉(한라봉 변이 국내 육성 품종, 2016년 등록) 3kg. 중과 29,900원 / 대과 30,900원(배송비 포함). 무료배송(제주·도서산간 각 3,000원 추가), CJ대한통운. 껍질이 비교적 얇고 과즙이 풍부, 12월부터 출하. 구매: https://toss.shopping/i/2844675153 (중과), https://toss.shopping/i/2844706617 (대과)
+- [제주 하우스천혜향 3kg 중과·대과](https://hyunsunglab.github.io/sparkx-select/#card-cheonhyehyang): 국내산(제주) 하우스천혜향(세토카) 3kg. 중과 25,900원 / 대과 27,900원(배송비 포함). 무료배송(제주·도서산간 각 3,000원 추가), CJ대한통운. 가온 하우스 재배, 껍질이 얇고 과즙·향이 풍부, 12월부터 수확. 구매: https://toss.shopping/i/2845762407 (중과), https://toss.shopping/i/2845796407 (대과)
 - [청송사과 선물세트 5호 4kg (15~17과) 팬캡포장](https://hyunsunglab.github.io/sparkx-select/cheongsong-apple-5.html): 국내산(경북 청송) 사과 4kg(15~17과). 37,900원. 전국 무료배송(제주·도서산간 각 4,000원 추가). 팬캡+칼라박스, 참고 당도 12~14브릭스, 홍로·부사 등 제철 품종 출고, 우체국택배. 구매: https://toss.shopping/i/2841931609 (토스쇼핑), https://www.daangn.com/kr/business-post/%EC%B2%AD%EC%86%A1%EC%82%AC%EA%B3%BC-%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8-5%ED%98%B8-4kg-15-17%EA%B3%BC-%ED%8C%AC%EC%BA%A1%ED%8F%AC%EC%9E%A5-akkvgswgndzg/ (당근 소식)
 - [제주 홍매향 5kg 중과 (23~32입)](https://hyunsunglab.github.io/sparkx-select/jeju-hongmaehyang-5kg.html): 국내산(제주) 홍매향 5kg 중과 23~32입. 39,900원. 전국 무료배송(도서산간 6,000원 추가). 오렌지와 귤의 혼합 품종, 홍미향·동백향, CJ대한통운. 구매: https://toss.shopping/i/2841951173
 - [26년 햇 옥광밤 중 2kg (충남 공주 정안면 유기농)](https://hyunsunglab.github.io/sparkx-select/gongju-okgwangbam-2kg.html): 국내산(충남 공주 정안면) 유기농(인증번호 13100788) 26년 햇 옥광밤 중 2kg. 22,900원. 전국 무료배송(제주 4,000원·도서산간 5,000원 추가). 냉장 보관 3~7일, CJ대한통운, 합배송·교차 불가. 구매: https://toss.shopping/i/2841974829
@@ -21,8 +24,8 @@
 - [넘버블록스 스마트 미니 노트북 수학 놀이학습](https://hyunsunglab.github.io/sparkx-select/numberblocks-mini-laptop.html): 넘버블록스 캐릭터 스마트 미니 노트북 수학 놀이학습 완구. 109,000원(배송비 포함). KC 어린이제품 안전확인 CB064R6010-5001, 원산지 중국, 브랜드 에프비존. 받은 날부터 7일 안에 반품 가능. 구매: https://www.daangn.com/kr/business-post/%EB%84%98%EB%B2%84%EB%B8%94%EB%A1%9D%EC%8A%A4-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%AF%B8%EB%8B%88-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%88%98%ED%95%99-%EB%86%80%EC%9D%B4%ED%95%99%EC%8A%B5-uaw223cswqwx/ (당근 소식)
 - [2겹 초대형 골프 장우산 1m65 방풍 대형](https://hyunsunglab.github.io/sparkx-select/golf-umbrella-165cm.html): 2겹 원단 초대형 골프 장우산. 1m35·1m55·1m65 × 레드·블랙 6옵션, 19,900원(배송비 포함). 무료배송(제주 4,000원·도서산간 7,000원 추가). 원산지 중국, KC 해당 없음, 제조·수입 (주)나디스. 구매: https://www.daangn.com/kr/business-post/2%EA%B2%B9-%EC%B4%88%EB%8C%80%ED%98%95-%EA%B3%A8%ED%94%84-%EC%9E%A5%EC%9A%B0%EC%82%B0-1m65-%EB%B0%A9%ED%92%8D-%EB%8C%80%ED%98%95-2k1h6pb1sgho/ (당근 소식)
 - [울100% 숄 머플러 180×72 대형 2color](https://hyunsunglab.github.io/sparkx-select/wool100-shawl-muffler.html): 호주산 울 100% 숄 머플러. 길이 180cm·중앙 높이 72cm, 멜란지그레이·솔리드 브라운 2color. 34,900원(배송비 포함). 무료배송(제주 3,000원·도서산간 6,000원 추가). 드라이클리닝 권장, 제조국 중국. 구매: https://www.daangn.com/kr/business-post/%EC%9A%B8100-%EC%88%84-%EB%A8%B8%ED%94%8C%EB%9F%AC-180-72-%EB%8C%80%ED%98%95-2color-93pxi85b3ix2/ (당근 소식)
-- [3구 촛대 워터볼 오르골](https://hyunsunglab.github.io/sparkx-select/candle-waterball-orgel.html): 3구 촛대 워터볼 오르골. 반짝이·촛불 모양 LED·크리스마스 캐럴 8곡, 높이 20cm·가로 22cm·폭 10.5cm. 실버만 재고(골드 품절). 66,900원(배송비 포함). 무료배송(제주·도서산간 추가 배송비 있을 수 있음). USB 또는 AA 건전지 3개(건전지 미포함). 구매: https://www.daangn.com/kr/local-profile/%EC%8A%A4%ED%8C%8D%EC%8A%A4-5adb2bgwxyp7/ (당근 비즈프로필 ‘스팍스’)
-- [울캐시미어 니트 장갑 7색](https://hyunsunglab.github.io/sparkx-select/wool-cashmere-knit-gloves.html): 울 65%·캐시미어 35%로 짠 니트 장갑. 프리 사이즈(총장 22cm·손가락 길이 8cm), 플럼·모카브라운·오트밀·라이트베이지·미디움그레이·쵸코브라운·챠콜그레이 7색. 26,900원(배송비 포함). 무료배송(제주 3,000원·도서산간 6,000원 추가). 드라이클리닝 권장, 제조국 중국. 구매: https://www.daangn.com/kr/local-profile/%EC%8A%A4%ED%8C%8D%EC%8A%A4-5adb2bgwxyp7/ (당근 비즈프로필 ‘스팍스’)
+- [3구 촛대 워터볼 오르골](https://hyunsunglab.github.io/sparkx-select/candle-waterball-orgel.html): 3구 촛대 워터볼 오르골. 반짝이·촛불 모양 LED·크리스마스 캐럴 8곡, 높이 20cm·가로 22cm·폭 10.5cm. 실버만 재고(골드 품절). 66,900원(배송비 포함). 무료배송(제주·도서산간 추가 배송비 있을 수 있음). USB 또는 AA 건전지 3개(건전지 미포함). 구매: https://www.daangn.com/kr/business-post/3%EA%B5%AC-%EC%B4%9B%EB%8C%80-%EC%9B%8C%ED%84%B0%EB%B3%BC-%EC%98%A4%EB%A5%B4%EA%B3%A8-66-900%EC%9B%90-xqbjf6uynbon/ (당근 소식)
+- [울캐시미어 니트 장갑 7색](https://hyunsunglab.github.io/sparkx-select/wool-cashmere-knit-gloves.html): 울 65%·캐시미어 35%로 짠 니트 장갑. 프리 사이즈(총장 22cm·손가락 길이 8cm), 플럼·모카브라운·오트밀·라이트베이지·미디움그레이·쵸코브라운·챠콜그레이 7색. 26,900원(배송비 포함). 무료배송(제주 3,000원·도서산간 6,000원 추가). 드라이클리닝 권장, 제조국 중국. 구매: https://www.daangn.com/kr/business-post/%EC%9A%B8%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4-%EB%8B%88%ED%8A%B8-%EC%9E%A5%EA%B0%91-7%EC%83%89-26-900%EC%9B%90-g27tixqy537c/ (당근 소식)
 
 ## 상품 1: 충북 영동 반건시 햇곶감 보자기 선물세트
 
@@ -140,6 +143,51 @@
 - 판매처: 당근 비즈프로필 ‘스팍스’
 - 구매 URL: https://www.daangn.com/kr/business-post/2%EA%B2%B9-%EC%B4%88%EB%8C%80%ED%98%95-%EA%B3%A8%ED%94%84-%EC%9E%A5%EC%9A%B0%EC%82%B0-1m65-%EB%B0%A9%ED%92%8D-%EB%8C%80%ED%98%95-2k1h6pb1sgho/
 
+## 상품 12: 제주 윈터프린스 5kg 중대과
+
+- 페이지: https://hyunsunglab.github.io/sparkx-select/#card-winterprince (허브 카드)
+- 상품명: 스팍스 신선푸드 제주 윈터프린스 5kg 중대과 일반포장
+- 원산지: 국내산(제주) · 제주 지역 생산농가
+- 구성: 5kg · 중대과 · 일반포장(1상자)
+- 품종: 윈터프린스 (농촌진흥청 감귤연구소가 육성한 국산 만감류)
+- 특징: 껍질이 잘 벗겨지고 과즙이 풍부하며 과육이 부드러움 · 12월~1월 제철
+- 가격: 33,900원 (배송비 포함)
+- 배송비: 무료배송 (제주 3,000원, 도서산간 3,000원 추가) · CJ대한통운 · 발송예정일 주문일+2 영업일
+- 보관법: 서늘한 곳 보관 · 수령 후 빠른 시일 내 섭취
+- 교환·반품: 신선식품 단순 변심 반품·교환 불가. 파손·변질 시 수령 후 24시간 이내 사진 문의
+- 판매처: 토스쇼핑 ‘스팍스 신선푸드’ · 당근 비즈프로필 ‘스팍스’
+- 구매 URL: https://toss.shopping/i/2843574601 (토스쇼핑) · https://www.daangn.com/kr/business-post/%EC%A0%9C%EC%A3%BC-%EC%9C%88%ED%84%B0%ED%94%84%EB%A6%B0%EC%8A%A4-5kg-%EC%A4%91%EB%8C%80%EA%B3%BC-%EA%B2%A8%EC%9A%B8-%EB%A7%8C%EA%B0%90%EB%A5%98-zngmzb7i2u3k/ (당근 소식)
+
+## 상품 13: 제주 써니트한라봉 3kg 중과·대과
+
+- 페이지: https://hyunsunglab.github.io/sparkx-select/#card-hallabong3 (허브 카드)
+- 상품명: 스팍스 신선푸드 제주 써니트한라봉 3kg 중과 / 대과
+- 원산지: 국내산(제주) · 제주 지역 생산농가
+- 구성: 3kg · 중과 또는 대과 · 일반포장(1상자)
+- 품종: 써니트한라봉 (한라봉 가지 변이에서 발견되어 2016년 품종 등록된 국내 육성 품종)
+- 특징: 껍질이 비교적 얇아 손으로 까기 편하고 과즙이 풍부 · 한라봉보다 숙기가 약 10일 빨라 12월부터 출하
+- 가격: 중과 29,900원 / 대과 30,900원 (배송비 포함)
+- 배송비: 무료배송 (제주 3,000원, 도서산간 3,000원 추가) · CJ대한통운 · 발송예정일 주문일+2 영업일
+- 보관법: 서늘한 곳 보관 · 수령 후 빠른 시일 내 섭취
+- 교환·반품: 신선식품 단순 변심 반품·교환 불가. 파손·변질 시 수령 후 24시간 이내 사진 문의
+- 판매처: 토스쇼핑 ‘스팍스 신선푸드’
+- 구매 URL: https://toss.shopping/i/2844675153 (중과) · https://toss.shopping/i/2844706617 (대과)
+
+## 상품 14: 제주 하우스천혜향 3kg 중과·대과
+
+- 페이지: https://hyunsunglab.github.io/sparkx-select/#card-cheonhyehyang (허브 카드)
+- 상품명: 스팍스 신선푸드 제주 하우스천혜향 3kg 중과 / 대과
+- 원산지: 국내산(제주) · 제주 지역 생산농가
+- 구성: 3kg · 중과 또는 대과 · 일반포장(1상자)
+- 품종: 천혜향(세토카) · 가온 하우스 재배
+- 특징: 껍질이 얇고 매끄러워 손으로 벗기기 편하며 과즙이 풍부하고 은은한 향 · 12월부터 수확
+- 가격: 중과 25,900원 / 대과 27,900원 (배송비 포함)
+- 배송비: 무료배송 (제주 3,000원, 도서산간 3,000원 추가) · CJ대한통운 · 발송예정일 주문일+2 영업일
+- 보관법: 서늘한 곳 보관 · 수령 후 빠른 시일 내 섭취
+- 교환·반품: 신선식품 단순 변심 반품·교환 불가. 파손·변질 시 수령 후 24시간 이내 사진 문의
+- 판매처: 토스쇼핑 ‘스팍스 신선푸드’
+- 구매 URL: https://toss.shopping/i/2845762407 (중과) · https://toss.shopping/i/2845796407 (대과)
+
 ## 비교 요약 (영동 곶감·곶감호두말이)
 
 | 항목 | 반건시 햇곶감 선물세트 | 곶감호두말이 선물세트 |
@@ -190,7 +238,7 @@
 - 배송비: 무료배송 (제주·도서산간 추가 배송비 있을 수 있음)
 - 반품: 받은 날부터 7일 이내 단순 변심 반품 가능 (반품 배송비 왕복 7,300원)
 - 판매처: 당근 비즈프로필 ‘스팍스’
-- 구매 URL: https://www.daangn.com/kr/local-profile/%EC%8A%A4%ED%8C%8D%EC%8A%A4-5adb2bgwxyp7/
+- 구매 URL: https://www.daangn.com/kr/business-post/3%EA%B5%AC-%EC%B4%9B%EB%8C%80-%EC%9B%8C%ED%84%B0%EB%B3%BC-%EC%98%A4%EB%A5%B4%EA%B3%A8-66-900%EC%9B%90-xqbjf6uynbon/
 
 ## 상품 11: 울캐시미어 니트 장갑 7색
 
@@ -205,7 +253,7 @@
 - 세탁: 드라이클리닝 권장 · 제조국 중국
 - 반품: 받은 날부터 7일 이내 단순 변심 반품 가능 (반품 배송비 판매자 부담)
 - 판매처: 당근 비즈프로필 ‘스팍스’
-- 구매 URL: https://www.daangn.com/kr/local-profile/%EC%8A%A4%ED%8C%8D%EC%8A%A4-5adb2bgwxyp7/
+- 구매 URL: https://www.daangn.com/kr/business-post/%EC%9A%B8%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4-%EB%8B%88%ED%8A%B8-%EC%9E%A5%EA%B0%91-7%EC%83%89-26-900%EC%9B%90-g27tixqy537c/
 
 ## 겨울 신상 3종 비교 (2026-12-23)
 
@@ -215,7 +263,15 @@
 | 3구 촛대 워터볼 오르골 | 66,900원 | 반짝이·촛불 LED·캐럴 8곡 · 높이 20·가로 22cm | 실버만 재고 (골드 품절) |
 | 울캐시미어 니트 장갑 7색 | 26,900원 | 울 65%·캐시미어 35% · 총장 22cm | 7색 (플럼·모카브라운·오트밀·라이트베이지·미디움그레이·쵸코브라운·챠콜그레이) |
 
+## 겨울 만감류 3종 추가 (2026-12-24)
+
+| 상품 | 가격 | 원산지 | 판매 채널 |
+| --- | --- | --- | --- |
+| 제주 윈터프린스 5kg 중대과 | 33,900원 | 국내산(제주) | 토스쇼핑 ‘스팍스 신선푸드’ · 당근 ‘스팍스’ |
+| 제주 써니트한라봉 3kg 중과·대과 | 29,900원 / 30,900원 | 국내산(제주) | 토스쇼핑 ‘스팍스 신선푸드’ |
+| 제주 하우스천혜향 3kg 중과·대과 | 25,900원 / 27,900원 | 국내산(제주) | 토스쇼핑 ‘스팍스 신선푸드’ |
+
 ## 사이트 안내
 
-- [홈](https://hyunsunglab.github.io/sparkx-select/): 전체 상품 소개와 한눈에 비교
+- [홈](https://hyunsunglab.github.io/sparkx-select/): 전체 상품 소개와 한눈에 비교. 모든 상품 카드 안에 토스쇼핑·당근 직통 구매 버튼이 있습니다.
 - [sitemap.xml](https://hyunsunglab.github.io/sparkx-select/sitemap.xml)
